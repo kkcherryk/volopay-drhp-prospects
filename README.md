@@ -23,11 +23,17 @@ python build/fetch.py --days 35      # 1. new SEBI filings since last run → bu
 python build/extract.py              # 2. download DRHPs, pull CFO + evidence → build/output/evidence/*.json
 ```
 
-3. Open Claude Code in this folder and say:
+3. Install the skill once, so Claude Code can find it:
+
+   ```bash
+   mkdir -p .claude/skills && cp -r skills/drhp-prospects .claude/skills/
+   ```
+
+   Then open Claude Code in this folder and say:
 
    > Run the drhp-prospects skill on the new filings.
 
-   Claude loads [`.claude/skills/drhp-prospects/SKILL.md`](.claude/skills/drhp-prospects/SKILL.md), qualifies
+   Claude loads [`skills/drhp-prospects/SKILL.md`](skills/drhp-prospects/SKILL.md), qualifies
    each company, reads the evidence, and appends rows to `build/output/research.json`.
 
 4. Check Claude's work:
