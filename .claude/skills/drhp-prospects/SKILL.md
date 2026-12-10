@@ -26,7 +26,7 @@ Drop the company and log the reason in `build/output/rejected.md` if it is:
 - **Multinational subsidiary**: Coca-Cola, Carlsberg, Korean/Japanese parents etc. Spend tools are chosen at global HQ.
 - **Competitor or payments company**: Razorpay, PhonePe, Paytm, Cashfree etc.
 - **Very large**: revenue above about ₹5,000 crore, or a group that already runs SAP across entities.
-Keep founder/promoter-led companies with about ₹100–3,000 crore revenue. That is Volopay's sweet spot.
+Keep promoter-led companies with about ₹40–4,000 crore revenue. That is the band this market covers.
 
 ## B. Name the finance person (strict)
 

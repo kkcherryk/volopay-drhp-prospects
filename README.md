@@ -39,6 +39,14 @@ python build/extract.py              # 2. download DRHPs, pull CFO + evidence �
 
 Helper: `python build/show.py "<company>"` prints the evidence for one company.
 
+5. Make the gift brief for a target (the "DRHP Controls Scan"):
+
+   ```bash
+   python build/brief.py "Hunger Pangs"   # → build/output/briefs/hunger-pangs-limited.md
+   ```
+   It goes in the Listing Day Kit with [`assets/ipo-spend-controls-checklist.md`](assets/ipo-spend-controls-checklist.md),
+   the checklist that the outreach messages offer.
+
 ## How each step works
 
 | Step | File | What it does | Who |
@@ -47,6 +55,7 @@ Helper: `python build/show.py "<company>"` prints the evidence for one company.
 | 2 Extract | `build/extract.py` | Converts each 400–700 page DRHP to text with page markers. Pulls the CFO line from the Definitions section and keyword hits (Tally, ERP, statutory-due delays, cash, cards, locations, headcount), each with its page. | Code |
 | 3 Research | `SKILL.md` | Qualifies (drops PSUs, MNC subsidiaries, payments companies, very large groups), names the CFO **only from a quote**, and writes a one-line why-now from the company's own admissions. | Claude |
 | 4 Verify | `build/to_table.py` | Checks the CFO name is on the cited page, the evidence quote is on the cited page, and links/dates match the scrape. Writes the final table. | Code |
+| 5 Brief | `build/brief.py` | Turns one company's evidence into a one-page "what your DRHP says about your controls" brief, filtering out boilerplate hits. | Code |
 
 ## Where Claude got it wrong
 
