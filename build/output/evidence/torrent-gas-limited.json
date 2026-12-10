@@ -1,0 +1,194 @@
+{
+  "filed_on": "2026-09-09",
+  "company": "Torrent Gas Limited",
+  "doc_type": "UDRHP",
+  "filing_url": "https://www.sebi.gov.in/filings/public-issues/sep-2026/torrent-gas-limited-udrhp-i_104350.html",
+  "drhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1788937260208.PDF",
+  "slug": "torrent-gas-limited",
+  "pages": 591,
+  "people": {
+    "cfo": [
+      {
+        "page": 6,
+        "quote": "s, see “Our Management – Board of Directors” on page 302 “Chief Financial Officer” or “CFO” The chief financial officer of our Company, namely Naresh Kumar Poddar. For details, see “Our Management – Key Managerial Personnel and Senior Management” on page 318 Company Secretary and Compliance Officer The company secretary and complianc"
+      }
+    ],
+    "company_secretary": [
+      {
+        "page": 3,
+        "quote": "ujarat, India Contact Person: Hardik Harshadkumar Sanghvi, Company Secretary and Compliance Officer; Telephone: +91 79 2662 8300; E-mail: cs@torrentgas.com PROMOTERS OF OUR COMPANY: TORRENT INVESTMENTS LIMITED (FORMERLY KNOWN AS TORRENT INVESTMENTS PRIVATE LIMITED), MEHTA FAMILY TRUST 1, MEHTA FAMILY TRUST 2, MEHTA FAMILY TRUST 3, MEHTA FAMILY TRUST 4, S"
+      },
+      {
+        "page": 6,
+        "quote": "on page 318 Company Secretary and Compliance Officer The company secretary and compliance officer of our Company, namely Hardik Harshadkumar Sanghvi. For details, see “Our Management – Key Managerial Personnel and Senior Management” on page 318 Corporate Office The corporate office of our Company, situated at Nr. Thaltej Metro Station, Thaltej Cross Ro"
+      }
+    ]
+  },
+  "evidence": {
+    "tally": [
+      {
+        "page": 273,
+        "quote": "itiatives undertaken at each stage and the corresponding strategic outcomes: Phase Description Strategic Outcome Foundation phase During the initial phase of our operations, we relied on legacy systems, including ‘Tally’ for accounting and ‘Microsoft SharePoint’ for document management, primarily to support capital expenditure tracking and basic operational requirements. Basic operational capability established. Core transformation We migrated from legacy systems to SAP S/4HANA for Utili"
+      }
+    ],
+    "erp": [
+      {
+        "page": 44,
+        "quote": "goods and services tax and income tax, are pending before the relevant appellate authorities. We have implemented a governance, risk and compliance application for assigning and monitoring privileged access to our SAP system and a privileged access management solution to monitor activities performed using privileged access. We have also enabled audit trail functionality at the database level and continue to work with the software vendor to address the inherent system limitations. In additio"
+      },
+      {
+        "page": 69,
+        "quote": "n across our Geographical Areas. Our consumer-facing digital platforms, including mobile applications, self-service portals and payment interfaces, are increasingly important as our consumer base expands. As we deploy SAP S/4HANA, field-force automation tools, automated meter reading systems and propose to deploy the GIS-enabled network management, the scale and complexity of our IT infrastructure continue to grow. Any failure of these systems, whether due to software malfunction, hardware f"
+      },
+      {
+        "page": 273,
+        "quote": "ogy and Digital Initiatives We leverage technology and digital systems as a core enabler of operational efficiency, safety oversight and consumer service across our authorized Geographical Areas. Our enterprise-wide SAP S/4HANA platform forms the backbone of our digital architecture and integrates key functions including gas sourcing, operations, billing, finance, procurement, inventory management and consumer service. This integrated platform enables standardized processes, real-time data a"
+      },
+      {
+        "page": 438,
+        "quote": "r value Rs. 10 each) for the financial year ended March 31, 2026 and the same was approved by the shareholders of the Company at the 8th Annual General Meeting on July 21, 2026. The Group and its Joint Venture are using SAP S4 HANA application (SAP) for books of accounts. The Group and its Joint Venture are using GRC application for assigning and monitoring privileged accesses since go-live of SAP system. Further, application layer logging is enabled for all changes except changes made using certa"
+      }
+    ],
+    "internal_controls": [
+      {
+        "page": 71,
+        "quote": "s or vendors, including acts involving misappropriation of assets, manipulation of records, billing irregularities, leakage or theft of gas, diversion of funds, collusion with external parties, or circumvention of our internal controls and standard operating procedures. While we have implemented internal control systems, standard operating procedures, maker-checker mechanisms, periodic audits, vendor onboarding protocols and oversight processes designed to mitigate such risks, these controls may not alway"
+      },
+      {
+        "page": 73,
+        "quote": "e relationships did not influence, or will not be perceived to influence, the commercial terms, valuation, timing or other aspects of such land acquisitions. 57. If we are unable to establish and maintain effective internal controls and compliance systems, our business and reputation could be adversely affected. Our operations require strict adherence to technical, safety, financial, environmental and regulatory standards prescribed under the PNGRB Act and related regulations. As our network expands ac"
+      },
+      {
+        "page": 74,
+        "quote": "and the past three Financial Years. While we have implemented measures such as standard operating procedures, regular internal audits, periodic compliance reviews and a structured risk management framework to prevent internal control failures, these measures may not fully eliminate all risks. Accordingly, we cannot assure that internal control failures will not occur in the future. Further, as we scale our operations, deploy new technologies, and integrate digital systems across Geographical Areas, our"
+      },
+      {
+        "page": 257,
+        "quote": "decision-making across infrastructure development, gas procurement, regulatory engagement and consumer service, and enables us to operate effectively within the evolving CGD regulatory framework. We maintain robust internal control systems, dedicated compliance and regulatory liaison teams, and regular engagement with regulatory authorities, including the PNGRB. Safety, ethics and compliance form core elements of our governance culture, reinforced through defined policies, training programs and monitorin"
+      },
+      {
+        "page": 273,
+        "quote": "functions including gas sourcing, operations, billing, finance, procurement, inventory management and consumer service. This integrated platform enables standardized processes, real-time data availability and improved internal controls, supporting scalability as our network and consumer base expand. We deploy field-force automation tools to monitor and manage on-ground activities related to operations and maintenance and safety inspections. These tools enable real-time work allocation, tracking and reportin"
+      },
+      {
+        "page": 311,
+        "quote": "he omnibus approvals given; (k) Scrutiny of inter-corporate loans and investments; (l) Undertaking or supervising valuation of undertakings or assets of the Company, wherever it is necessary; (m) Evaluation of internal financial controls and risk management systems; (n) Reviewing, with the management, performance of statutory and internal auditors, adequacy of the internal control systems; (o) Reviewing compliance with the provisions of the Securities and Exchange Board of India (Prohibition of Insider T"
+      }
+    ],
+    "material_weakness": [
+      {
+        "page": 44,
+        "quote": "s are not recorded in the audit trail and that the audit trail does not retain the values before such changes are made. The annexure to the auditor’s reports issued under the Companies (Auditor's Report) Order, 2020 (“CARO”) also includes observations that certain title deeds of immovable properties continue to be held in the names of entities amalgamated with our Company pending updation of ownership records, and that certain statutory dues, including value added tax, entry tax, goods and serv"
+      },
+      {
+        "page": 307,
+        "quote": "not have any performance linked bonus or a profit-sharing plan in which our Directors have participated. Shareholding of Directors in our Company Our Articles of Association do not require our Directors to hold qualification shares. As on date of this Updated Draft Red Herring Prospectus – I, none of our Directors hold Equity Shares in our Company. Interest of Directors All our Directors may be deemed to be interested to the extent of fees and commission, if any, payable to them for atte"
+      },
+      {
+        "page": 310,
+        "quote": "tments made in the financial statements arising out of audit findings; • Compliance with listing and other legal requirements relating to financial statements; • Disclosure of any related party transactions; and • Qualifications / modified opinion(s) in the draft audit report. (e) Reviewing, with the management, the quarterly, half-yearly and annual financial statements before submission to the Board for approval; (f) Reviewing, with the management, the statement of uses / application of funds"
+      },
+      {
+        "page": 311,
+        "quote": "proval of the appointment of the Chief Financial Officer of the Company (“CFO”) (i.e., the whole- time finance director or any other person heading the finance function or discharging that function) after assessing the qualifications, experience and background, etc., of the candidate; (y) To formulate, review and make recommendations to the Board to amend the Audit Committee charter from time to time; (z) Overseeing a vigil mechanism established by the Company, providing for adequate safeguards agai"
+      },
+      {
+        "page": 313,
+        "quote": "ncy, if required. b. considers candidates from a wide range of backgrounds, having due regard to diversity; and c. considers the time commitments of the candidates. (iii) Formulation of the criteria for determining qualifications, positive attributes and independence of a director; (iv) Identification of persons who are qualified to become directors and who may be appointed in senior management in accordance with the criteria laid down, and recommend to the Board their appointment and removal;"
+      },
+      {
+        "page": 327,
+        "quote": "s one of the Promoters of our Company and is also the Non-Executive Director of the Company. For the complete profile of Jinal Sudhirbhai Mehta, along with details of his date of birth, personal address, educational qualifications, professional experience, positions held in the past, directorships held, and business and financial activities, other ventures and special achievements, see “Our Management – Board of Directors” on page 302. His permanent account number is AFVPM9728F. As on the date"
+      }
+    ],
+    "cash": [],
+    "reimbursement": [
+      {
+        "page": 76,
+        "quote": "ness, results of operations, financial condition and cash flows would be adversely affected. 63. Our Promoters, Directors, Key Managerial Personnel and Senior Management may have interests in our Company other than reimbursement of expenses incurred or normal remuneration or benefits, which could result in conflicts of interest with us. Our Promoters, certain of our Directors, our Key Managerial Personnel and members of Senior Management are interested in our Company, in addition to regular remune"
+      },
+      {
+        "page": 131,
+        "quote": "stponed or withdrawn or abandoned for any reason or in the event the Offer is not successfully completed, all expenses in relation to the Offer, including the fees of the BRLMs and legal counsels, and their respective reimbursement for expenses which may have accrued up to the date of such postponement, withdrawal, abandonment or failure as set out in their respective engagement letters, shall be borne and paid by our Company and the Promoter Selling Shareholder in accordance with applicable law. The"
+      },
+      {
+        "page": 306,
+        "quote": "a Vijay Haribhakti is entitled to receive sitting fees of ₹0.10 million for attending each meeting of the Board and / or the committees constituted by the Board. Our Independent Directors may be paid commission and reimbursement of expenses as permitted under the Companies Act and the SEBI Listing Regulations. Our Company has not entered into any contract appointing or fixing the remuneration of a Director, or manager in the two years preceding the date of this Updated Draft Red Herring Prospectus"
+      },
+      {
+        "page": 307,
+        "quote": "s may be deemed to be interested to the extent of fees and commission, if any, payable to them for attending meetings of the Board or a committee thereof, as well as to the extent of other remuneration, commission and reimbursement of expenses, if any, payable to them by our Company. Manoj Jain may be deemed to be interested to the extent of remuneration paid to him for services rendered as officer of our Company. For further details, see “Other Financial Information – Related Party Transactions” on page"
+      },
+      {
+        "page": 320,
+        "quote": "sonnel and the Senior Management are interested in our Company to the extent of the remuneration (including any variable pay incentives), or benefits to which they are entitled to as per their terms of appointment and reimbursement of expenses incurred by them during the ordinary course of their service. Except as disclosed herein, none of our Key Managerial Personnel or Senior Management have been paid any consideration of any nature from our Company, other than their remuneration. Our Key Manageri"
+      },
+      {
+        "page": 328,
+        "quote": "f interest of our Promoters in our Company, see “Other Financial Information – Related Party Transactions” beginning on page 445. None of our Promoters who are Directors are interested in any remuneration, benefits, reimbursement of expenses. For further details, see “Our Management” on page 302. None of our Promoters have any interest, in any property acquired or proposed to be acquired by our Company within the preceding three years from the date of this Updated Draft Red Herring Prospectus – I, o"
+      }
+    ],
+    "cards": [],
+    "vendors": [],
+    "employees": [
+      {
+        "page": 276,
+        "quote": "condition and cash flows” on page 45. Human Resources We believe that our people are a critical enabler of safe, reliable and scalable operations across our authorized Geographical Areas. As of June 30, 2026, we employed 881 personnel on a permanent basis across corporate, operations, projects, marketing, gas sourcing, finance, technical services and consumer service functions, supported by contract manpower engaged primarily for execution-intensive and field-level activities. Set out below is a breakdown"
+      }
+    ],
+    "locations": [
+      {
+        "page": 187,
+        "quote": "E 187 ==== 187 Figure 19: City Gas: From Alternate Fuel to Indispensable Utility Source: PNGRB, Crisil ▪ C-PNG Outlook Commercial PNG represents a scalable growth opportunity for CGD companies across hotels, restaurants, canteens, hostels, institutional kitchens, hospitals and other commercial establishments. Compared with commercial LPG cylinders, PNG offers a continuous, metered and uninterrupted fuel supply, eliminating cylinder handling, storage and replacement requirements while reducin"
+      },
+      {
+        "page": 194,
+        "quote": "pted pipeline supply, supporting predictable cooking performance and enhanced consumer convenience. 2. Commercial PNG Commercial PNG is promoted as a cleaner substitute for LPG and other liquid fuels across hotels, restaurants, hospitals, educational institutions, bakeries, laundries, malls and other commercial establishments. Its key advantages include: • Uninterrupted fuel availability, supporting continuous business operations without dependence on cylinder replenishment. • Elimination of"
+      },
+      {
+        "page": 196,
+        "quote": "enabling agricultural residues, municipal solid waste, animal waste and other organic feedstocks to be converted into renewable gaseous fuel. As of FY2026, approximately 1,825 CBG plants have been registered, of which 210 plants have been commissioned, while1,615 plants are at various stages of development, indicating a significant project pipeline. The continued commissioning of these projects is expected to augment domestic renewable gas availability, support the gradual integration of CBG into C"
+      },
+      {
+        "page": 200,
+        "quote": "value along corridors. Figure 25: National Highway Corridors split by Lane Source: PIB New economic corridors create fresh industrial clusters and logistics hubs, boosting PNG-Industrial demand as factories, warehouses and cold chains increasingly shift to cleaner fuels. Peri-urban growth and new townships along corridors expand the addressable market for PNG-Domestic. Improved roads also reduce logistics costs for equipment and speed up CGD network rollout, while better connectivity support"
+      },
+      {
+        "page": 262,
+        "quote": "risk of accumulation, fire or explosion) and convenience, as PNG offers uninterrupted supply (without the need for booking or storage of cylinders), and ease of installation. Commercial PNG consumers include hotels, restaurants, hospitals, educational institutions, retail establishments and other small businesses, where demand is driven by reliability of supply, convenience and predictable and lesser energy costs. Pricing and onboarding structures for commercial consumers are differentiated based on"
+      },
+      {
+        "page": 271,
+        "quote": ", metals, textiles and food processing, offering reliable supply, competitive pricing and flexible contractual structures linked to alternative fuel economics. Commercial PNG demand is driven through outreach to hotels, restaurants, hospitals, educational institutions and retail establishments, supported by differentiated pricing and onboarding schemes based on consumption profiles. We use temporary supply arrangements, including decompression facilities, vehicle-based gas supply and limited local pipeli"
+      }
+    ],
+    "delayed_dues": [
+      {
+        "page": 71,
+        "quote": "raudulent activities by our employees or service providers could have an adverse effect on our business, prospects, results of operations, financial condition and cash flows. 55. There have been certain instances of delays in payment of statutory dues by us in the past. Any delay in payment of statutory dues by us in future, may result in the imposition of penalties and in turn may have an adverse effect on our business, results of operations, financial condition and cash flows. We are required to pay certain statu"
+      },
+      {
+        "page": 72,
+        "quote": "cable statutory dues, we have, in the past, experienced delays in payments of certain statutory dues. There have been no delays in payment of income tax and goods and services tax. Set forth below are the instances of delays in payment of statutory dues during the periods and financial years indicated: Particula rs Three months period ended June 30, 2026 Financial Year 2026 2025 2024 Amou nt delay ed (₹ in millio n) Perio d of delay (rangi ng in days) Numb er of instan ces Amou nt delay ed (₹ in milli"
+      }
+    ],
+    "objects": [
+      {
+        "page": 5,
+        "quote": "..................................................... 107 CAPITAL STRUCTURE ......................................................................................................................................... 116 OBJECTS OF THE OFFER ..................................................................................................................................... 131 BASIS FOR THE OFFER PRICE .................................................................................................................."
+      },
+      {
+        "page": 125,
+        "quote": ") with respect to the Equity Shares locked-in as Minimum Promoters’ Contribution for 18 months from the date of Allotment, the loan must have been granted to our Company for the purpose of financing one or more of the objects of the Offer, and the pledge of such Equity Shares must be one ==== PAGE 126 ==== 126 of the terms of the sanction of the loan. However, such lock-in will continue pursuant to any invocation of the pledge and the transferee of the Equity Shares pursuant to such invocation shall not be"
+      },
+      {
+        "page": 131,
+        "quote": "der, for which they may in the future receive customary compensation. 27. None of the BRLMs are an associate (as defined under the SEBI Merchant Bankers Regulations) of our Company. ==== PAGE 131 ==== 131 OBJECTS OF THE OFFER The objects of the Offer are to (i) achieve the benefits of listing the Equity Shares on the Stock Exchanges; and (ii) carry out the Offer for Sale of up to 335,000,000 Equity Shares aggregating up to ₹[●] million by the Promoter Selling Shareholder. For details, see “The"
+      },
+      {
+        "page": 510,
+        "quote": "er. The Offer The Offer comprises an Offer for Sale by the Promoter Selling Shareholder. Expenses for the Offer shall be shared between our Company and the Promoter Selling Shareholder in the manner specified in “Objects of the Offer – Offer expenses”, on page 131. Ranking of the Equity Shares The Equity Shares being offered and Allotted in the Offer shall rank pari passu in all respects with the existing Equity Shares including rights in respect of dividend and other corporate benefits if any, decla"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "filed_on": "2026-11-14",
+  "company": "Rediff com India Limited",
+  "doc_type": "UDRHP",
+  "filing_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/rediff-com-india-limited-udrhp-i_105794.html",
+  "drhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1794830920691.PDF",
+  "slug": "rediff-com-india-limited",
+  "pages": 585,
+  "people": {
+    "cfo": [
+      {
+        "page": 7,
+        "quote": "anagement – Brief profiles of our Directors” on page 305 “Chief Financial Officer” or “CFO” Chief financial officer of our Company, namely, Ramawtar Taparia. For further details, see “Our Management – Key Managerial Personnel of our Company” on page 322 “Committee(s)” Duly constituted committee(s) of our Board of Directors. For furthe"
+      },
+      {
+        "page": 41,
+        "quote": "ss Advance Given 39.37 6.74% - - - - - - Ramawtar Taparia Chief Financial Officer Salaries and ESOP to key managerial personnel 1.34 0.23% 5.42 0.41% 5.16 1.39% 4.10 1.14% Vandana Sharma Company Secretary Salaries and ESOP to key 0.60 0.10% 1.73 0.13% 1.43 0.38% 1.35 0.37% ==== PAGE 42 ==== 37 managerial personnel * Infibeam Pr"
+      }
+    ],
+    "company_secretary": [
+      {
+        "page": 3,
+        "quote": "e: www.investor.rediff.com; Contact person: Vandana Sharma, Company Secretary and Compliance Officer E-mail: secretarial@rediff-inc.com; Corporate Identity Number: U22100MH1996PLC096077 THE PROMOTERS OF OUR COMPANY: VISHAL AJITBHAI MEHTA AND AVENUESAI LIMITED (FORMERLY KNOWN AS INFIBEAM AVENUES LIMITED) INITIAL PUBLIC OFFER OF UP TO [●] EQUITY SHARES OF"
+      },
+      {
+        "page": 7,
+        "quote": "” on page 310 “Company Secretary and Compliance Officer” Company secretary and compliance officer of our Company, namely, Vandana Sharma. For further details, see “Our Management – Key Managerial Personnel of our Company” on page 322 “Connected Entities” In terms of Regulations 2(1)(pp) of the SEBI ICDR Regulations, (i) any body corporate in which 20%"
+      }
+    ]
+  },
+  "evidence": {
+    "tally": [],
+    "erp": [
+      {
+        "page": 44,
+        "quote": "Shopify Plus, Adobe Commerce Features, integrations, pricing, scalability, support ==== PAGE 44 ==== 39 9. We face product development, commercialisation and scaling risks in relation to our proposed enterprise ERP, CRM and HRMS modules, and any delays, failures, technological deficiencies or lack of market acceptance could materially and adversely affect our ability to compete and grow our enterprise business. Our enterprise business operates under the “Rediff One” brand and is identifi"
+      },
+      {
+        "page": 159,
+        "quote": "including enterprise communication and productivity (Rediff Enterprise) and business enablement platform for e-commerce (Rediff Commerce). The proposed platform is envisaged to integrate enterprise resource planning (ERP), customer relationship management (CRM) and human resource management systems (HRMS), along with workflow automation, data analytics and cloud-first infrastructure, with a view to offering end-to-end digital solutions to enterprises across various sectors and scales of opera"
+      },
+      {
+        "page": 161,
+        "quote": "d backend engineers, DevOps professionals, QA specialists and security engineers. The team will be ==== PAGE 161 ==== 156 responsible for the design, development and deployment of six integrated enterprise modules (ERP, CRM, HRMS, workflow automation, data analytics and cloud infrastructure) and a common platform layer. Legal, licensing and professional services covers statutory audits, industry certifications (including ISO, SOC 2, PCI-DSS and DPDP Act compliance), intellectual property p"
+      },
+      {
+        "page": 194,
+        "quote": "platforms. Enterprises operate across hybrid and multi-cloud environments, resulting in higher data movement, replication, backup, and synchronization requirements. Additionally, the migration of enterprise email and ERP systems to cloud-based platforms have structurally raised data consumption. Cloud email services generate continuous data flows through communication, attachments, archiving, compliance, and security processing, while SaaS-based ERP systems handle high volumes of transactional"
+      },
+      {
+        "page": 203,
+        "quote": "2025, accounting for ~39% of total spends, reflecting increased adoption of cloud-based, subscription-led applications. The remaining spend is distributed primarily across cybersecurity, PaaS, data analytics & BI, and ERP, indicating sustained investments in security, platform modernization, and data-driven capabilities alongside a comparatively smaller share for mature core systems. Graph in relation to India’s Software Market Segments (CY 2025): Source: Secondary Research, The Knowledge Co"
+      },
+      {
+        "page": 204,
+        "quote": "services, while niche players deliver solutions focused on a specific function or problem area. In enterprise IT solutions, the industry comprises a mix of global full-stack providers, including Google, Microsoft and Oracle, as well as specialised global players such as Salesforce, HubSpot and Zendesk. In addition, the Indian market includes domestic full-stack providers offering integrated SaaS-based solutions across enterprise email, ERP, CRM and data analytics, alongside niche players focused"
+      }
+    ],
+    "internal_controls": [
+      {
+        "page": 86,
+        "quote": "minal proceedings. The digital nature of our business, including user data repositories, payment integrations and cloud-based infrastructure, heightens the potential impact of any such incident. We have implemented internal controls, including background verification of key personnel, role-based access controls, segregation of duties, and periodic internal audits, to mitigate the risk of such incidents. However, these controls may not be fully effective in preventing or detecting all instances of fraud or"
+      },
+      {
+        "page": 91,
+        "quote": "r business. For further information in relation to the interests of our Promoters, please see “Our Promoters and Promoter Group – Interests of our Promoters” on page 328. 60. Failure to maintain an effective system of internal controls could adversely affect our ability to manage financial risks and accurately report our financial results. An effective internal control system is essential for ensuring the accuracy and reliability of our financial reporting, safeguarding our assets, preventing and detecting"
+      },
+      {
+        "page": 92,
+        "quote": "policies, compliance requirements, and internal guidelines. ==== PAGE 92 ==== 87 We periodically test and update our internal processes and systems and there have been no instances of failure to maintain effective internal controls and compliance system in the three months period ended June 30, 2026 and the Financial Year 2026, Financial Year 2025 and Financial Year 2024. However, we are exposed to operational risks arising from the potential inadequacy or failure of internal processes or systems, and ou"
+      },
+      {
+        "page": 102,
+        "quote": "rt any changes in our results of operations as promptly as other listed companies. Furthermore, as a listed company, we will need to maintain and improve the effectiveness of our disclosure controls and procedures and internal control over financial reporting, including keeping adequate records of daily transactions. In order to maintain and improve the effectiveness of our disclosure controls and procedures and internal control over financial reporting, significant resources and management attention will"
+      },
+      {
+        "page": 317,
+        "quote": "r-corporate loans and investments; (j) valuation of undertakings or assets of the Company and appointing a registered valuer in terms of Section 247 of the Companies; Act, wherever it is necessary; (k) evaluation of internal financial controls and risk management systems: (l) reviewing, with the management, performance of statutory and internal auditors, and adequacy of the internal control systems; (m) reviewing the adequacy of internal audit function, if any, including the structure of the internal audit depart"
+      },
+      {
+        "page": 318,
+        "quote": "mance of its duties. The Audit Committee shall mandatorily review the following information: (a) management discussion and analysis of financial condition and results of operations; (b) management letters/letters of internal control weaknesses issued by the statutory auditors of the Company; (c) internal audit reports relating to internal control weaknesses; (d) the appointment, removal and terms of remuneration of the chief internal auditor shall be subject to review by the Audit Committee; (e) sta"
+      }
+    ],
+    "material_weakness": [
+      {
+        "page": 36,
+        "quote": "ated Financial Information – Notes 7C, 7D and 40” on page 377, and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” on page 417. 6. Our Statutory Auditors have included certain qualifications, reservations, adverse remarks in connection with the Companies (Auditor’s Report) Order, 2020 in the examination report issued in respect of the Restated Consolidated Financial Information. The examination report on our Restated Consolidated Financial Information for three"
+      },
+      {
+        "page": 37,
+        "quote": "ccounts) Rules, 2014. User access has been reviewed, and additional monitoring and compliance checks have been implemented. Impact: NIL Reporting under the Companies (Auditors Report) Order, 2020 Clause vii(b) of CARO, 2020 Order The particulars of statutory dues referred to in sub-clause (a) which have not been deposited on account of a dispute, are as follows: Name of the Statute Nature of Dues Forum where dispute is pending Period to which the amount relates Amount (₹ m"
+      },
+      {
+        "page": 38,
+        "quote": "sidiaries have since been migrated to a new enterprise resource planning system incorporating the audit trail (edit log) feature. Additional monitoring and compliance checks have been implemented. Impact: NIL Emphasis of matter We draw attention to Note 2(a) of the financial statements, which outline the company’s economic situation. The company has accumulated losses that exceeds its paid-up capital and free reserves, creating uncertainty about its ability to continue as a going concern. However,"
+      },
+      {
+        "page": 39,
+        "quote": "djusting event for the financial statements for the year ended 31 March 2024. Our opinion is not modified in respect of the above matters. Reporting under the Companies (Auditors Report) Order, 2020 Clause vii(b) of CARO, 2020 Order The particulars of statutory dues referred to in sub-clause (a) which have not been deposited on account of a dispute, are as follows: Name of the Statute Nature of Dues Forum where dispute is pending Period to which the amount relates Amount (₹"
+      },
+      {
+        "page": 297,
+        "quote": "e 1 of the Shareholders’ Rights Agreement has been terminated according to its terms. • Clause 2.2 provides for right to demand registration, pursuant to which the Company is required to undertake the registration, qualification or compliance of shares upon a written request by certain shareholders. However, the Company is not obligated to take any such action prior to the earlier of December 31, 2002 or six months after the effective date of any Indian law, regulation or governmental order permitting"
+      },
+      {
+        "page": 305,
+        "quote": "ficate of incorporation to amend its governing terms and change its name to “Rediff.com, Inc.”. Pursuant to the amended and restated certificate of incorporation dated February 27, 2001, and name change certificate of qualification dated March 05, 2001, the name of ThinkIndia.com, Inc. was changed to “Rediff.com, Inc.”, which was further reflected in the amended statement by foreign corporation dated February 27, 2001. Its registered office is situated at Incorporating Services, Ltd., 3500 South DuPont"
+      }
+    ],
+    "cash": [
+      {
+        "page": 24,
+        "quote": "PAT Margin ‘PAT Margin’ is calculated as PAT for the period/year divided by revenue from operations. Operating Cash Flows Operating Cash Flow is calculated starting from Profit Before Tax (PBT), after adding back non-cash expenses such as depreciation and amortisation, adjusting for non-operating items, and incorporating changes in working capital. Net Worth Net worth is computed as the aggregate value of the paid-up share capital and all reserves created out of the profits and securities premium accou"
+      },
+      {
+        "page": 175,
+        "quote": "==== PAGE 175 ==== 170 (6) PAT Margin’ is calculated as PAT for the period/year divided by revenue from operations. (7) Operating Cash Flow is calculated starting from Profit Before Tax (PBT), after adding back non-cash expenses such as depreciation and amortisation, adjusting for non-operating items, and incorporating changes in working capital. (8 Net worth is computed as the aggregate value of the paid-up share capital and all reserves created out of the profits and securities premium account and"
+      },
+      {
+        "page": 249,
+        "quote": "for tax expense/(credit). (6) PAT Margin’ is calculated as PAT for the period/year divided by revenue from operations. (7) Operating Cash Flow is calculated starting from Profit Before Tax (PBT), after adding back non-cash expenses such as depreciation and amortisation, adjusting for non-operating items, and incorporating changes in working capital. (8 Net worth is computed as the aggregate value of the paid-up share capital and all reserves created out of the profits and securities premium account and"
+      },
+      {
+        "page": 349,
+        "quote": "ar ended March 31, 2026, the company acquired platform business pursuant to the business transfer agreement dated August 11, 2025 for aggrerate consideration of ₹ 8004.9 million. The consideration was discharged through cash payment of ₹ 4,000 million and issue of equity shares amounting to ₹ 4,003.9 million. The issue of equity shares reprents a non cash investing and financing transcation and, accordingly, has not been included in statement of cash flows. Refer Note 46 for detailed information. 344 ==== P"
+      }
+    ],
+    "reimbursement": [
+      {
+        "page": 41,
+        "quote": "41 ==== 36 Solutions Limited Pirimid Technologies Limited Associate Company Services taken 19.81 3.39% 63.53 4.76% 26.91 7.23% - - AvenuesAI Limited (formerly known as Infibeam Avenues Limited) Holding Company Reimbursement 0.53 0.09% 1.38 0.10% - - - - Pirimid Technologies Limited Associate Company Reimbursement - - 0.01 0.00% - - - - Odigma Consultancy Solutions Limited Group Company Reimbursement 0.07 0.01% 0.34 0.03% - - - - Infinium Motors Private Limited Group Company Purchase of capita"
+      },
+      {
+        "page": 120,
+        "quote": "irimid Technologies Limited Associate Company Services taken 19.81 3.39% 63.53 4.76% 26.91 7.23% - - ==== PAGE 120 ==== 115 AvenuesAI Limited (formerly known as Infibeam Avenues Limited) Holding Company Reimbursement 0.53 0.09% 1.38 0.10% - - - - Pirimid Technologies Limited Associate Company Reimbursement - - 0.01 0.00% - - - - Odigma Consultancy Solutions Limited Group Company Reimbursement 0.07 0.01% 0.34 0.03% - - - - Infinium Motors Private Limited Group Company Purchase"
+      },
+      {
+        "page": 122,
+        "quote": "1 Inter Company Payable written back - - 52.46 - Infibeam Projects Management Private Limited Wholly Owned Subsidiary 1 Services Given 12.00 12.00 - - 2 Reimbursement 1.35 2.94 - - 3 Interest Income 9.97 20.00 - - 4 Rent expense 2.52 5.04 - - 5 Business Advance Given 170.50 1,391.29 - - 6 Receipt against Business Advance Giv"
+      },
+      {
+        "page": 311,
+        "quote": "titled to the following remuneration and perquisites: (in ₹ million, unless otherwise stated) Particulars Terms Annual fixed salary Nil Annual variable pay/ Performance bonus Nil Other perquisites and benefits Reimbursement of any out-of-pocket expenses, travelling and other incidental expenses incurred for attending meetings of the Board and committee of the Board In Financial Year 2026, Vishal Ajitbhai Mehta has not received any remuneration. Remuneration details of our Non-Executive Direct"
+      },
+      {
+        "page": 313,
+        "quote": "of our Directors may be deemed to be interested to the extent of fees, if any, payable to them for attending meetings of the Board or a committee thereof as well as to the extent of other remuneration, commission and reimbursement of expenses, if any, payable to them: Our Directors may be deemed to be interested to the extent of Equity Shares held by them or by the entities in which they are associated as promoters, directors, partners, proprietors or trustees or held by their relatives, and any divide"
+      },
+      {
+        "page": 328,
+        "quote": "Key Managerial Personnel and Senior Management are interested in our Company to the extent of (i) the remuneration or incentives, if any, to which they are entitled in accordance with the terms of their appointment or reimbursement of expenses incurred by them during the ordinary course of business by our Company (ii) the Equity Shares, if any, and employee stock options held by them or their relatives and companies, firms and trusts, in which they are interested as directors, proprietors, members, partn"
+      }
+    ],
+    "cards": [
+      {
+        "page": 207,
+        "quote": "drive towards digital economy. Graph in relation to India’s Digital Payment Market by Value (FY) (in ₹ trilion): Source: RBI, The Knowledge Company Analysis Note: Includes RTGS, IMPS, NACH, NEFT, UPI, AePS, ABPS, Credit card, Debit card, BHIM Adhaar Pay, ECS, NETC, Wallets Note: 2030P refers to projected data The growth of digital payments can also be linked with below trends: • Cash withdrawal: Cash withdrawals across ATMs, Micro-ATMs, and PoS terminals went up in FY 2023, followed by a gradu"
+      },
+      {
+        "page": 215,
+        "quote": "Interchange Fee (Paid by merchant) Applicable to transactions above INR 2,000. The fee ranges from 0.5% to 1.1% of the transaction value, depending on the merchant category. P2M Payment from a customer's RuPay Debit Card on UPI INR 0 UPI Payments carried out through Rupay Debit Card are free P2M Payment from a customer's RuPay Credit Card on UPI Merchant Discount Rate (MDR) MDR charges (1%-2%) may apply depending upon the size of the business and the transaction amount. Also, small"
+      },
+      {
+        "page": 216,
+        "quote": "ents, data retrieval or processing transactions, and other financial data exchange activities. o Issuing and Acquiring Services: Processing fees for issuing and acquiring solutions, net margin or commission income on prepaid card distribution, interest income on funds held for customers, breakage income on unused prepaid card balances, and one-time program initiation and implementation fees. o Technology & Advertising Services: Platform service fees for technology design, development, operation, integ"
+      },
+      {
+        "page": 276,
+        "quote": "stem” has been defined as a system that enables payment to be affected between a payer and a beneficiary, involving clearing, payment or settlement service, or all of them. A “payment system” includes systems enabling credit card operations, debit card operations, smart card operations, money transfer operations or similar operations, but does not include a stock exchange. Under the PSSA, a “system provider” means a person who operates an authorised payment system. Under the PSSA, it is mandatory to"
+      },
+      {
+        "page": 291,
+        "quote": "nk of India Act, 1934 and to further undertake and do the business and set up outlets such as branches, Automated Teller Machines (ATMs), Business Correspondents (BCs), Acceptance of demand deposits, Issuance of ATM / Debit Cards, Payments and remittance services, Internet Banking, Function as Business Correspondent (BC) of another bank etc. and to undertake only certain restricted activities permitted to banks under the Banking Regulation Act, 1949 as allowed by the Reserve Bank of India from time to"
+      },
+      {
+        "page": 293,
+        "quote": "nk of India Act, 1934 and to further undertake and do the business and set up outlets such as branches, Automated Teller Machines (ATMs), Business Correspondents (BCs), Acceptance of demand deposits, Issuance of ATM / Debit Cards, Payments and remittance services, Internet Banking, Function as Business Correspondent (BC) of another bank etc. and to undertake only certain restricted activities permitted to banks under the Banking Regulation Act, 1949 as allowed by the Reserve Bank of India from time t"
+      }
+    ],
+    "vendors": [],
+    "employees": [
+      {
+        "page": 424,
+        "quote": "tion continues to be a key area of focus. We seek to maintain a collaborative and inclusive work environment to improve workforce stability and reduce attrition-related operational disruptions. As of June 30, 2026, we employed 226 personnel, approximately 37% of whom were part of our technology team. Going forward, our results of operations may be influenced by the availability of skilled workforce and our ability to scale our workforce in line with business requirements, manage attrition levels effectively, and"
+      }
+    ],
+    "locations": [
+      {
+        "page": 233,
+        "quote": "ons. • Order, Inventory, and Fulfilment Management: Core e-commerce infrastructure includes integrated order management systems (OMS) and inventory management solutions that enable real-time tracking across warehouses, stores, and third-party sellers. These systems support automated order processing, inventory synchronisation, demand forecasting, returns management, and fulfilment optimisation, thereby reducing stock-outs, improving delivery timelines, and enhancing operational efficiency. • Custo"
+      }
+    ],
+    "delayed_dues": [
+      {
+        "page": 83,
+        "quote": "ance that either action will be completed in a timely manner, which may require regulatory clarifications, and could adversely affect the timeline and successful completion of the Issue. 48. There have been certain delays in the payment of statutory dues and any delay in payment of such statutory dues may attract interest, penalties or other actions from the relevant government authorities, which could adversely affect our financial condition and cash flows. ==== PAGE 84 ==== 79 Our Company, in the regular course o"
+      },
+      {
+        "page": 84,
+        "quote": "and professional taxes. There have been delays in payment of statutory dues, including employee provident fund contributions and professional tax payments by our Company. Except as disclosed below, there have been no delays in payment of statutory dues: (The remainder of this page has intentionally been left blank) ==== PAGE 85 ==== 80 Particulars July 2026 to Sept 2026 Apr 2026 to June 2026 Financial Year 2026 Financial Year 2025 Financial Year 2024 Number of instance s Duratio n of the Default (in da"
+      },
+      {
+        "page": 86,
+        "quote": "s period ended June 30, 2026 and the Financial Year 2026, Financial Year 2025 and Financial Year 2024, our inability to make timely payment of our statutory dues could result in us paying interest or penalties on the delay in payment of statutory dues, which could adversely affect our business, our results of operations and financial condition. 49. Any fraud, theft or embezzlement by our employees, vendors or contractors, if it occurs, could adversely affect our operations, financial condition and reputation. Our ope"
+      }
+    ],
+    "objects": [
+      {
+        "page": 4,
+        "quote": "............................................................... 118 CAPITAL STRUCTURE ............................................................................................................................... 127 OBJECTS OF THE ISSUE ............................................................................................................................ 152 BASIS FOR ISSUE PRICE ........................................................................................................................... 167"
+      },
+      {
+        "page": 6,
+        "quote": "nsistency between the definitions given below and the definitions contained in the General Information Document (as defined below), the definitions given below shall prevail. The terms not defined herein but used in “Objects of the Issue”, “Basis for Issue Price”, “Statement of Special Tax Benefits”, “Industry Overview”, “Key Regulations and Policies”, “History and Certain Corporate Matters”, “Restated Consolidated Financial Information”, “Financial Indebtedness”, “Outstanding Litigation and Material Developm"
+      },
+      {
+        "page": 15,
+        "quote": "to valid Bids being received at or above the Issue Price “Net Proceeds” Proceeds of the Issue less Issue related expenses. For further details regarding the use of the Net Proceeds and the Issue expenses, please see “Objects of the Issue – Net Proceeds” on page 152 “Net QIB Portion” The portion of the QIB Portion less the number of Equity Shares Allotted to the Anchor Investors “Non-Institutional Bidders” or “NIBs” All Bidders that are not QIBs or RIBs or Eligible Shareholders Bidding in the Shareholders"
+      },
+      {
+        "page": 19,
+        "quote": "ng “Monthly Unique Visits” Number of distinct users visiting a platform at least once within a month “NDCP” National Digital Communications Policy, 2018 “Objects” The objects of this Issue. For further details, see “Objects of the Issue” on page 152 “OTP” One time password “P2M” Person to merchant “P2P” Peer to peer “Payment Aggregator(s)” A third-party provider that offers a unified platform to merchants for processing multiple payment methods “Primary Issue” Any issuance of Equity Shares or convertible"
+      },
+      {
+        "page": 28,
+        "quote": "d familiarity with the Company, the formal transition to his leadership role is recent. 4. We have received quotations aggregating to ₹ 1,588 million from Dev Information Technology Limited in relation to one of our Objects of the Issue, and two of our Group Companies namely, Pirimid Technologies Limited and Odigma Consultancy Solutions Limited; and our Corporate Promoter, a listed Indian company are engaged in businesses similar to ours (with common pursuits). Each of these arrangements may give rise to act"
+      },
+      {
+        "page": 31,
+        "quote": "rthiness, ability to raise additional capital and compliance with financial covenants. For further details, see “Management’s Discussion and Analysis of Financial Condition and Results of Operations” on page 417 and “Objects of the Issue” on page 152. 2. We acquired the BuildaBazaar (now rebranded as Rediff Commerce) business vertical and IPMPL pursuant to a Business Transfer Agreement which became effective from September 30, 2025, and IPMPL, which operates a coworking and technology campus infrastructure bu"
+      }
+    ]
+  }
+}

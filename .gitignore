@@ -1,0 +1,3 @@
+build/output/pdf/
+build/output/text/
+__pycache__/
